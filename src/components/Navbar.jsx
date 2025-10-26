@@ -1,9 +1,21 @@
-import React from "react";
+import React, { useState } from "react";
 import "../CSS/Navbar.css";
 import logo from "../assets/logo.avif";
-import { FaArrowRightLong, FaEnvelope, FaClock, FaBellConcierge, FaPhone, FaLocationDot } from "react-icons/fa6";
+import { FaArrowRightLong, FaEnvelope, FaClock, FaBellConcierge, FaPhone, FaLocationDot, FaBars } from "react-icons/fa6";
+import { FaTimes } from "react-icons/fa";
+
 
 function Navbar() {
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
+
+  const toggleMenu = () => {
+    setIsMenuOpen(!isMenuOpen);
+  };
+
+  const closeMenu = () => {
+    setIsMenuOpen(false);
+  };
+
   return (
     <header className="nav-container">
       <section className="nav-top">
@@ -32,12 +44,17 @@ function Navbar() {
       <div className="nav-bg">
         <div className="nav-overlay">
           <div className="nav-main">
-            <nav className="nav-links">
+            {/* Hamburger Menu Button */}
+            <div className="hamburger-menu" onClick={toggleMenu}>
+              {isMenuOpen ? <FaTimes className="icon" /> : <FaBars className="icon" />}
+            </div>
+
+            <nav className={`nav-links ${isMenuOpen ? "nav-links-active" : ""}`}>
               <ul>
-                <li><a href="#">HOME</a></li>
-                <li><a href="#">MENU</a></li>
-                <li><a href="#">ABOUT</a></li>
-                <li><a href="#">CONTACT</a></li>
+                <li><a href="#" onClick={closeMenu}>HOME</a></li>
+                <li><a href="#" onClick={closeMenu}>MENU</a></li>
+                <li><a href="#" onClick={closeMenu}>ABOUT</a></li>
+                <li><a href="#" onClick={closeMenu}>CONTACT</a></li>
               </ul>
             </nav>
 
@@ -55,9 +72,8 @@ function Navbar() {
 
           <div className="view">
             <p>
-               <FaBellConcierge className="icon" />
+              <FaBellConcierge className="icon" />
               <span>VIEW MENU</span>
-             
             </p>
           </div>
 
@@ -68,7 +84,6 @@ function Navbar() {
               </h1>
               <button className="menu-btn">
                 <span>VIEW MENU &#8594;</span>
-
               </button>
             </div>
           </div>

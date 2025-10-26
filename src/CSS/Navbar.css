@@ -31,7 +31,7 @@
 }
 
 .icon {
-   font-size: 1rem;
+  font-size: 1rem;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -51,6 +51,7 @@
   background-color: rgba(0, 0, 0, 0.5);
   width: 100%;
   height: 100%;
+  position: relative;
 }
 
 .nav-main {
@@ -60,6 +61,7 @@
   padding: 20px 40px;
   flex-wrap: wrap;
   gap: 20px;
+  position: relative;
 }
 
 .nav-logo img {
@@ -91,14 +93,15 @@
   color: #c59d5f;
 }
 
-.nav-button{
-    margin-right: 55px;
+.nav-button {
+  margin-right: 55px;
 }
+
 .nav-button button {
-  display: inline-flex;     
-  align-items: center;      
+  display: inline-flex;
+  align-items: center;
   justify-content: center;
-  gap: 6px;                 
+  gap: 6px;
   width: 250px;
   background-color: #d1a64c;
   color: #000;
@@ -108,7 +111,7 @@
   font-weight: 600;
   font-size: 1rem;
   transition: all 0.3s ease;
-  white-space: nowrap;   
+  white-space: nowrap;
   margin-bottom: 10px;
 }
 
@@ -119,9 +122,8 @@
 
 .nav-button .icon {
   font-size: 1.1rem;
-  vertical-align: middle;  
+  vertical-align: middle;
 }
-
 
 .hero-heading {
   position: absolute;
@@ -147,7 +149,6 @@
 }
 
 .menu-btn {
-
   margin-top: 25px;
   background-color: #d1a64c;
   color: #000;
@@ -174,33 +175,149 @@
   padding: 15px 15px;
 }
 
-.view .icon{
-    position: relative;
-    left: 30px;
-    font-size: 30px;
+.view .icon {
+  position: relative;
+  left: 30px;
+  font-size: 30px;
 }
 
+/* Hamburger Menu Styles */
+.hamburger-menu {
+  display: none;
+  cursor: pointer;
+  font-size: 1.5rem;
+  color: #fff;
+  z-index: 1001;
+  padding: 5px;
+}
+
+/* Mobile Styles */
 @media (max-width: 768px) {
   .nav-top {
     flex-direction: column;
     font-size: 0.85rem;
     padding: 10px 20px;
   }
+
+  .hamburger-menu {
+    display: block;
+    position: absolute;
+    left: 20px;
+    top: 20px;
+  }
+
   .nav-main {
     flex-direction: column;
     align-items: center;
     gap: 15px;
+    padding: 20px;
   }
+
+  .nav-links {
+    position: fixed;
+    top: 0;
+    left: -100%;
+    width: 80%;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.95);
+    transition: left 0.3s ease-in-out;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .nav-links-active {
+    left: 0;
+  }
+
   .nav-links ul {
     flex-direction: column;
-    gap: 10px;
+    gap: 30px;
     align-items: center;
+    width: 100%;
   }
+
+  .nav-links a {
+    font-size: 1.2rem;
+    padding: 10px 20px;
+    display: block;
+    width: 100%;
+    text-align: center;
+  }
+
+  .nav-logo {
+    order: -1;
+    margin-top: 10px;
+  }
+
+  .nav-button {
+    margin-right: 0;
+    margin-top: 10px;
+  }
+
+  .nav-button button {
+    width: 200px;
+  }
+
   .hero-box h1 {
     font-size: 2.2rem;
   }
+
   .menu-btn {
     padding: 10px 25px;
+  }
+}
+
+/* Tablet Styles */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .hamburger-menu {
+    display: block;
+    position: absolute;
+    left: 20px;
+    top: 20px;
+  }
+
+  .nav-links {
+    position: fixed;
+    top: 0;
+    left: -100%;
+    width: 300px;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.95);
+    transition: left 0.3s ease-in-out;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .nav-links-active {
+    left: 0;
+  }
+
+  .nav-links ul {
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+    width: 100%;
+  }
+
+  .nav-links a {
+    font-size: 1.2rem;
+    padding: 10px 20px;
+    display: block;
+    width: 100%;
+    text-align: center;
+  }
+
+  .nav-main {
+    justify-content: center;
+    gap: 40px;
+  }
+
+  .nav-logo {
+    order: -1;
   }
 }
 
@@ -208,24 +325,33 @@
   .nav-top {
     padding: 8px 10px;
   }
+
   .hero-box h1 {
     font-size: 1.8rem;
     line-height: 1.3;
   }
+
   .head {
     margin-top: 80px;
   }
+
   .nav-button {
     margin-top: 65px;
-    margin-right: 0;;
+    margin-right: 0;
   }
+
   .menu-btn {
     padding: 8px 20px;
     font-size: 0.9rem;
     margin-top: 50px;
   }
+
   .nav-logo img {
     width: 60px;
     height: 60px;
+  }
+
+  .nav-links {
+    width: 100%;
   }
 }

@@ -1,7 +1,7 @@
 .specials-container {
   text-align: center;
   padding: 80px 20px;
-  width: 100%;
+  width: 80%;
   max-width: 1200px;
   margin: 0 auto;
   position: relative;
@@ -126,25 +126,6 @@
   transform: scale(1.1);
 }
 
-/* --- Responsiveness --- */
-@media (max-width: 1024px) {
-  .card {
-    width: 180px;
-    height: 250px;
-  }
-
-  .card.left {
-    transform: translateX(-220px) scale(0.7);
-  }
-
-  .card.right {
-    transform: translateX(220px) scale(0.7);
-  }
-
-  .section-title {
-    font-size: 2.4rem;
-  }
-}
 
 @media (max-width: 768px) {
   .carousel {
@@ -170,6 +151,9 @@
 }
 
 @media (max-width: 480px) {
+  .specials-container{
+    width: 80%;
+  }
   .carousel {
     height: 260px;
   }
