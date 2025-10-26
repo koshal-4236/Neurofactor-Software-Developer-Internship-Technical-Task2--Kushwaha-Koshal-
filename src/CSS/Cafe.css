@@ -1,0 +1,136 @@
+.booking-section {
+  background-image: url("../assets/cafe.jpg");
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  color: white;
+}
+
+.overlay-content {
+  position: relative;
+  max-width: 500px;
+  margin-left: 80px;
+  top: 0;
+}
+
+.small-text {
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: gold;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.title {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 20px;
+  color: white;
+}
+
+.description {
+  font-size: 16px;
+  color: white;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.book-btn {
+  background-color: #d4af37;
+  color: #000;
+  border: none;
+  padding: 12px 24px;
+  font-weight: 600;
+  font-size: 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.book-btn:hover {
+  background-color: #fff;
+  color: #000;
+}
+
+
+@media (max-width: 768px) {
+  .booking-section {
+    height: 70vh;
+    padding: 0 40px;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .overlay-content {
+    margin: 0 auto;
+    top: 0;
+    max-width: 80%;
+  }
+
+  .title {
+    font-size: 36px;
+  }
+
+  .description {
+    font-size: 15px;
+  }
+
+  .book-btn {
+    padding: 10px 22px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .booking-section {
+    height: auto;
+    padding: 60px 20px;
+    background-size: cover;
+  }
+
+  .overlay-content {
+    margin: 0;
+    top: 0;
+    text-align: center;
+  }
+
+  .small-text {
+    font-size: 11px;
+  }
+
+  .title {
+    font-size: 28px;
+    margin-bottom: 15px;
+  }
+
+  .description {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .book-btn {
+    padding: 10px 20px;
+    font-size: 13px;
+    border-radius: 3px;
+  }
+}
+
+@media (max-width: 360px) {
+  .title {
+    font-size: 24px;
+  }
+
+  .description {
+    font-size: 13px;
+  }
+
+  .book-btn {
+    font-size: 12px;
+    padding: 8px 18px;
+  }
+}

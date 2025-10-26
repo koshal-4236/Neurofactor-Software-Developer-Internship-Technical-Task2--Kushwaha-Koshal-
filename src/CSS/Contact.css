@@ -1,0 +1,72 @@
+.contact-section {
+ background-image: url("../assets/backk.jpg");
+  background-size: cover;
+  color: #f0e6d2;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.contact-header {
+  margin-bottom: 40px;
+}
+
+.sub-heading {
+  font-size: 0.9rem;
+  color: #aaa;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.main-heading {
+  font-family: Georgia, serif;
+  font-size: 3rem;
+  font-weight: 700;
+  margin: 10px 0 0 0;
+}
+
+.contact-info-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.contact-card {
+
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px); 
+  border: 1px solid rgba(255, 255, 255, 0.2); 
+  border-radius: 15px;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.3); 
+  padding: 30px;
+  text-align: left;
+}
+
+.card-title {
+  font-size: 0.8rem;
+  font-weight: bold;
+  color: #aaa;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+}
+
+.card-content {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #f0e6d2;
+  margin: 0;
+  white-space: pre-wrap;
+}
+
+@media (max-width: 600px) {
+  .main-heading {
+    font-size: 2.2rem;
+  }
+
+  .contact-info-container {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  }
+}
