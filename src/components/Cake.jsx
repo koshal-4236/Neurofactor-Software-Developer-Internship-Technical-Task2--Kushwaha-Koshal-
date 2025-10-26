@@ -12,7 +12,7 @@ const specials = [
 
 function Cake() {
   return (
-    <div className="cake-section">
+    <section className="cake-section">
       <div className="cake-header">
         <p className="offer-text">WE OFFER</p>
         <h1 className="main-heading">
@@ -36,7 +36,7 @@ function Cake() {
           </div>
         </div>
       ))}
-    </div>
+    </section>
   );
 }
 

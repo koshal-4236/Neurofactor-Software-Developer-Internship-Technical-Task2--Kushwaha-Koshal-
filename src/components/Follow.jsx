@@ -23,7 +23,7 @@ const specials = [
 
 function Follow() {
   return (
-    <div className="follow-container">
+    <section className="follow-container">
       <div className="follow-header">
         <div>
         <p>Gallery</p>
@@ -42,7 +42,7 @@ function Follow() {
           </div>
         ))}
       </div>
-    </div>
+    </section>
   );
 }
 

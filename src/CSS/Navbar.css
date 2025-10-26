@@ -182,7 +182,6 @@
   font-size: 25px;
 }
 
-/* Hamburger Menu Styles */
 .hamburger-menu {
   display: none;
   cursor: pointer;
@@ -192,7 +191,6 @@
   padding: 5px;
 }
 
-/* Mobile Styles */
 @media (max-width: 768px) {
   .nav-top {
     flex-direction: column;
@@ -270,7 +268,6 @@
   }
 }
 
-/* Tablet Styles */
 @media (min-width: 769px) and (max-width: 1024px) {
   .hamburger-menu {
     display: block;

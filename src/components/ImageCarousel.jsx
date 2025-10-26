@@ -23,7 +23,7 @@ export default function SpecialsCarousel() {
     setCurrent((prev) => (prev === specials.length - 1 ? 0 : prev + 1));
 
   return (
-    <div className="specials-container">
+    <section className="specials-container">
       <p className="section-subtitle">OUR MENU</p>
       <h2 className="section-title">
         Our <span>Specials</span>
@@ -56,6 +56,6 @@ export default function SpecialsCarousel() {
         <button onClick={prevSlide}>&#8592;</button>
         <button onClick={nextSlide}>&#8594;</button>
       </div>
-    </div>
+    </section>
   );
 }

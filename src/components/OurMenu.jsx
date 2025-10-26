@@ -20,7 +20,7 @@ const specials = [
 
 function OurMenu() {
   return (
-    <>
+    <section>
       <div className="menu-header">
         <p>EXPLORE MENU</p>
         <h1>Our Menu</h1>
@@ -40,7 +40,7 @@ function OurMenu() {
           </div>
         ))}
       </div>
-    </>
+    </section>
   );
 }
 

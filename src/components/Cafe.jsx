@@ -2,7 +2,7 @@ import React from 'react'
 import "../CSS/Cafe.css"
 function Cafe() {
   return (
-    <div  className="booking-section">
+    <section  className="booking-section">
     {/* <img src={cafe} alt="cafe"/> */}
      <div className="overlay-content">
         <p className="small-text">BOOKING</p>
@@ -19,7 +19,7 @@ function Cafe() {
         <button className="book-btn">BOOK NOW →</button>
       </div>
     
-    </div>
+    </section>
   )
 }
 

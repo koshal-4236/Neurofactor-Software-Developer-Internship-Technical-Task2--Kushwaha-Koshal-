@@ -29,7 +29,7 @@ const specials = [
 
 function Highlight() {
   return (
-    <div className="highlight-section">
+    <section className="highlight-section">
       <div className="highlight-header">
         <p className="subtitle">OUR TOP PICKUPS</p>
         <h1 className="title">Monthly Highlights</h1>
@@ -47,7 +47,7 @@ function Highlight() {
           </div>
         ))}
       </div>
-    </div>
+    </section>
   );
 }
 
